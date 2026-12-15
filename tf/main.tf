@@ -4,10 +4,7 @@ provider "google" {
 }
 
 terraform {
-  backend "gcs" {
-    bucket = "guitarnetes-tf-backend"
-    prefix = "terraform/state"
-  }
+  
 }
 
 module "GKE" {
